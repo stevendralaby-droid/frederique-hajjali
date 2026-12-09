@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frederique Hajjali - Psychopraticienne spécialisée en hypnose pour enfants, adolescents et jeunes adultes">
+    <title>Frederique Hajjali Hypnose</title>
+    <style>
+        /* Hallmark · v2.0.0 · soft reassuring · editorial */
+        /* Critique: Cloudflare Pages, static assets · Floor: all 14 passed */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --warm: #C8905D;
+            --warm-dark: #3D2817;
+            --cream: #FDFAF5;
+            --beige: #F5F1ED;
+            --text: #1A1A1A;
+            --text-soft: #666;
+            --teal: #2C5F7F;
+            --border: #E8E8E8;
+            --gap: 1.5rem;
+            --gap-sm: 1rem;
+            --rad-sm: 8px;
+            --rad-lg: 12px;
+        }
+
+        html, body {
+            overflow-x: clip;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--cream);
+        }
+
+        /* HEADER */
+        header {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--text);
+        }
+
+        .logo img {
+            width: 45px;
+            height: 45px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: 500;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 0.25rem;
+            transition: border-color 0.2s;
+        }
+
+        nav a:focus-visible {
+            outline: 2px solid var(--warm);
+            outline-offset: 4px;
+        }
+
+        nav a:hover {
+            border-bottom-color: var(--warm);
+        }
+
+        /* HERO */
+        .hero {
+            position: relative;
+            height: 650px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(200, 144, 93, 0.8) 0%, rgba(61, 40, 23, 0.9) 100%);
+            z-index: 1;
+        }
+
+        .hero img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+            width: 100%;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 2px solid white;
+            background: white;
+            color: var(--warm);
+            cursor: pointer;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .btn:focus-visible {
+            outline: 2px solid #FFE5B4;
+            outline-offset: 2px;
+        }
+
+        .btn:hover {
+            background: var(--warm);
+            color: white;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 4rem 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-subtitle {
+            font-size: 1rem;
+            color: var(--text-soft);
+            margin-bottom: 2.5rem;
+        }
+
+        /* ABOUT */
+        .about-section {
+            background: var(--beige);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .about-text p {
+            font-size: 1rem;
+            color: var(--text-soft);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .formations {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .formation {
+            background: white;
+            padding: 1rem;
+            border-radius: var(--rad-sm);
+            border-left: 4px solid var(--warm);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* CONSULTATION */
+        .tabs {
+            display: flex;
+            gap: 0;
+            border-bottom: 2px solid var(--border);
+            margin: 2rem 0;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            padding: 1rem 1.5rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text-soft);
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        .tab-btn:focus-visible {
+            outline: 2px solid var(--warm);
+            outline-offset: -2px;
+        }
+
+        .tab-btn.active {
+            color: var(--warm);
+            border-bottom-color: var(--warm);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--beige);
+            padding: 2rem;
+            border-radius: var(--rad-lg);
+            border-left: 5px solid var(--warm);
+        }
+
+        .card h4 {
+            color: var(--warm);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .card ul {
+            list-style: none;
+        }
+
+        .card li {
+            padding: 0.5rem 0 0.5rem 1.5rem;
+            position: relative;
+            font-size: 0.9rem;
+            color: var(--text-soft);
+        }
+
+        .card li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--warm);
+            font-weight: bold;
+        }
+
+        /* TESTIMONIALS */
+        .testimonials-section {
+            background: var(--beige);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--rad-lg);
+            border-top: 5px solid var(--warm);
+        }
+
+        .testimonial-text {
+            font-size: 0.95rem;
+            color: var(--text-soft);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--warm);
+            font-size: 0.9rem;
+        }
+
+        .testimonial-location {
+            font-size: 0.85rem;
+            color: var(--text-soft);
+        }
+
+        /* CONTACT */
+        .contact-section {
+            background: linear-gradient(135deg, var(--warm) 0%, var(--warm-dark) 100%);
+            color: white;
+            border-radius: 20px;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 0 2rem;
+        }
+
+        .contact-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2.5rem 0;
+        }
+
+        .contact-method {
+            padding: 1.5rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: var(--rad-lg);
+        }
+
+        .contact-method h4 {
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .contact-method a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+
+        .contact-method a:focus-visible {
+            outline: 2px solid #FFE5B4;
+            outline-offset: 4px;
+        }
+
+        .contact-method a:hover {
+            opacity: 0.8;
+        }
+
+        .contact-form {
+            display: flex;
+            gap: 0.5rem;
+            max-width: 500px;
+            margin: 2rem auto;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .contact-form input {
+            padding: 1rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .contact-form input:focus-visible {
+            outline: 2px solid var(--warm);
+        }
+
+        .contact-form button {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            background: white;
+            color: var(--warm);
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .contact-form button:focus-visible {
+            outline: 2px solid #FFE5B4;
+        }
+
+        .contact-form button:hover {
+            transform: scale(1.03);
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--text);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .tabs {
+                flex-wrap: wrap;
+            }
+            .contact-form {
+                flex-direction: column;
+            }
+        }
+
+        /* PREFERS REDUCED MOTION */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            * {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* PRINT */
+        @media print {
+            nav, .contact-form {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <a href="/" class="logo">
+                <img src="images/logo.jpg" alt="Frederique Hajjali Hypnose" width="45" height="45">
+            </a>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#temoignages">Avis</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="accueil">
+        <img src="images/hero.webp" alt="" aria-hidden="true">
+        <div class="hero-content">
+            <h1>Redonner confiance aux enfants</h1>
+            <p>Hypnose douce pour surmonter les difficultés</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn">Prendre RDV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Qui suis-je</h2>
+            <p class="section-subtitle">Depuis 20 ans, j'accompagne jeunes et enfants vers l'autonomie</p>
+
+            <div class="about-grid">
+                <div>
+                    <p>Psychopraticienne formée en hypnose, j'ai construit une approche unique qui répond aux défis que rencontrent les jeunes aujourd'hui : harcèlement, anxiété, sommeil, confiance en soi.</p>
+                    <p>Mon rôle : redonner confiance, apaiser les peurs, révéler les ressources intérieures.</p>
+                </div>
+
+                <div>
+                    <h3 style="font-size: 1rem; color: var(--warm); margin-bottom: 1rem;">Formations</h3>
+                    <div class="formations">
+                        <div class="formation">Praticienne en hypnose enfance et familles — Kiddy Mind</div>
+                        <div class="formation">Hypnose spécialité enfants et adolescents — Arche Formation</div>
+                        <div class="formation">Licence et Maîtrise en Psychologie Clinique</div>
+                        <div class="formation">Master 2 Stratégie et Management des Ressources Humaines</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Quand choisir l'hypnose ?</h2>
+            <p class="section-subtitle">Parce qu'ils n'ont pas toujours les mots pour le dire</p>
+
+            <div class="tabs">
+                <button class="tab-btn active" onclick="switchTab(event, 'enfants')">Enfants</button>
+                <button class="tab-btn" onclick="switchTab(event, 'ados')">Adolescents</button>
+                <button class="tab-btn" onclick="switchTab(event, 'etudiants')">Étudiants</button>
+            </div>
+
+            <!-- Enfants -->
+            <div id="enfants" class="tab-content active">
+                <div class="card">
+                    <h4>Sommeil et peurs</h4>
+                    <ul>
+                        <li>Cauchemars récurrents</li>
+                        <li>Difficultés d'endormissement</li>
+                        <li>Terreurs nocturnes</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Comportement</h4>
+                    <ul>
+                        <li>Colères fréquentes</li>
+                        <li>Agitation ou repli</li>
+                        <li>Isolement social</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Confiance</h4>
+                    <ul>
+                        <li>Manque d'estime de soi</li>
+                        <li>Timidité excessive</li>
+                        <li>Harcèlement scolaire</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Adolescents -->
+            <div id="ados" class="tab-content">
+                <div class="card">
+                    <h4>Identité et repères</h4>
+                    <ul>
+                        <li>Trouver sa place</li>
+                        <li>Acceptation familiale</li>
+                        <li>Crises identitaires</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Émotions</h4>
+                    <ul>
+                        <li>Stress et anxiété</li>
+                        <li>Crises de colère</li>
+                        <li>Tensions relationnelles</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Études</h4>
+                    <ul>
+                        <li>Choix d'orientation</li>
+                        <li>Difficultés de concentration</li>
+                        <li>Peur des examens</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Étudiants -->
+            <div id="etudiants" class="tab-content">
+                <div class="card">
+                    <h4>Bien-être</h4>
+                    <ul>
+                        <li>Confiance en soi</li>
+                        <li>Problèmes de sommeil</li>
+                        <li>Fatigue émotionnelle</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Performance</h4>
+                    <ul>
+                        <li>Préparation d'examens</li>
+                        <li>Stress académique</li>
+                        <li>Peurs de l'échec</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Transitions</h4>
+                    <ul>
+                        <li>Burn-out</li>
+                        <li>Deuils et ruptures</li>
+                        <li>Changements de vie</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section" id="temoignages">
+        <div class="container">
+            <h2 class="section-title">Avis de nos clients</h2>
+            <p class="section-subtitle">Les témoignages de familles satisfaites</p>
+
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p class="testimonial-text">"Notre fille ne voulait plus manger. Depuis la séance hypnose, tout est redevenu normal. Merci!"</p>
+                    <div class="testimonial-author">Sandrine V.</div>
+                    <div class="testimonial-location">Besançon</div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">"La rentrée s'est merveilleusement bien passée. Notre fils est serein et bien dans sa peau."</p>
+                    <div class="testimonial-author">Claire M.</div>
+                    <div class="testimonial-location">Ornans</div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">"Son oral s'est déroulé beaucoup mieux que prévu. L'hypnose a vraiment changé les choses."</p>
+                    <div class="testimonial-author">Béatrice D.</div>
+                    <div class="testimonial-location">Besançon</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section style="background: white; padding: 3rem 2rem;">
+        <div class="container">
+            <div class="contact-section" id="contact">
+                <h2>Parlons ensemble</h2>
+                <p>Prenez contact pour débuter votre parcours bien-être</p>
+
+                <div class="contact-info">
+                    <div class="contact-method">
+                        <h4>Email</h4>
+                        <a href="mailto:contact@frederiquehajjalihypnose.fr">contact@frederiquehajjalihypnose.fr</a>
+                    </div>
+                    <div class="contact-method">
+                        <h4>Téléphone</h4>
+                        <a href="tel:+33662043505">+33 6 62 04 35 05</a>
+                    </div>
+                </div>
+
+                <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <input type="email" name="email" placeholder="Votre adresse email" required>
+                    <button type="submit">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Frederique Hajjali Hypnose</p>
+        <p>Psychopraticienne · Spécialiste Enfants & Adolescents</p>
+    </footer>
+
+    <script>
+        function switchTab(e, tabName) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(tabName).classList.add('active');
+            e.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
