@@ -44,4 +44,5 @@ Un éclairage rassurant pour aider votre enfant à retrouver sérénité, autono
 function show(n,scroll){n=Math.max(1,Math.min(max,n));cur=n;if(tpl[n])list.innerHTML=tpl[n];pag.querySelectorAll('.pagination__trigger').forEach(function(b){var on=b.textContent.trim()===String(n);b.classList.toggle('pagination__trigger--current',on);if(on){b.setAttribute('aria-current','page');b.disabled=true;}else{b.removeAttribute('aria-current');b.disabled=false;}});var prev=pag.querySelector('[data-testid="button-previous"]'),next=pag.querySelector('[data-testid="button-next"]');if(prev)prev.disabled=n===1;if(next)next.disabled=n===max;var u=new URL(location.href);if(n===1)u.searchParams.delete('page');else u.searchParams.set('page',n);history.replaceState(null,'',u);if(scroll)root.scrollIntoView({behavior:'smooth',block:'start'});}
 pag.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||b.disabled)return;var id=b.getAttribute('data-testid')||'';if(id==='button-previous')show(cur-1,true);else if(id==='button-next')show(cur+1,true);else{var n=parseInt(b.textContent,10);if(n)show(n,true);}});
 var q=parseInt(new URLSearchParams(location.search).get('page'),10);show(q||1,false);})();
-</script></body></html>
+</script><script src="/_cc/forms.js" defer></script>
+</body></html>
