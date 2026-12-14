@@ -6,11 +6,11 @@
   var FORMS = {
     'Contact form 12': {
       kind: 'contact',
-      success: 'Registration submitted successfully',
+      success: 'Merci, votre demande a bien été envoyée. Je vous recontacte très vite.',
       fields: [
-        { id: 'Votre Nom', key: 'nom', required: 'First name is required' },
-        { id: 'Téléphone', key: 'telephone', required: 'This field is required' },
-        { id: 'Votre adresse mail', key: 'email', required: 'Email ', email: 'Email' },
+        { id: 'Votre Nom', key: 'nom', required: 'Merci d\'indiquer votre nom' },
+        { id: 'Téléphone', key: 'telephone', required: 'Merci d\'indiquer votre numéro de téléphone' },
+        { id: 'Votre adresse mail', key: 'email', required: 'Merci d\'indiquer votre adresse e-mail', email: 'Adresse e-mail non valide' },
         { id: 'Age du patient', key: 'age' }
       ]
     },
@@ -18,7 +18,7 @@
       kind: 'subscribe',
       success: 'Merci, message envoyé avec succès',
       fields: [
-        { id: 'Email', key: 'email', required: 'Champ e-mail requis ici', email: 'Please enter a valid email address' }
+        { id: 'Email', key: 'email', required: 'Champ e-mail requis ici', email: 'Merci d\'entrer une adresse e-mail valide' }
       ]
     }
   };
@@ -83,9 +83,9 @@
       var h = document.createElement('div');
       h.className = 'submit-message__heading';
       h.setAttribute('data-v-536dc4c9', '');
-      h.textContent = 'Something went wrong';
+      h.textContent = 'Une erreur est survenue';
       var t = document.createElement('div');
-      t.textContent = 'Please try again later';
+      t.textContent = 'Merci de réessayer plus tard, ou de m\'appeler au 06 62 04 35 05.';
       box.appendChild(h);
       box.appendChild(t);
     }
