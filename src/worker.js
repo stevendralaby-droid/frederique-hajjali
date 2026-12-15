@@ -102,6 +102,14 @@ export default {
       url.hostname = "frederiquehajjalihypnose.fr";
       return Response.redirect(url.toString(), 301);
     }
+    const REDIRECTS = {
+      "/hypnose-enfant-region-besancon": "/hypnose-pour-enfant",
+      "/services-de-therapie-approche-bienveillante": "/contact-bien-etre",
+    };
+    const path = url.pathname.replace(/\/+$/, "");
+    if (REDIRECTS[path]) {
+      return Response.redirect(`https://frederiquehajjalihypnose.fr${REDIRECTS[path]}`, 301);
+    }
     if (url.pathname === "/api/contact") {
       if (request.method !== "POST") return json({ ok: false }, 405);
       return handleForm(request, env);
