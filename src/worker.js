@@ -98,6 +98,10 @@ async function handleForm(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.hostname === "www.frederiquehajjalihypnose.fr") {
+      url.hostname = "frederiquehajjalihypnose.fr";
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.pathname === "/api/contact") {
       if (request.method !== "POST") return json({ ok: false }, 405);
       return handleForm(request, env);
